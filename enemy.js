@@ -7,7 +7,7 @@ function setupEnemy() {
 }
 
 function updateEnemy() {
-  enemyY += 3; // 낙하 속도
+  enemyY += 5; // 낙하 속도
   if (enemyY > height) {
     enemyY = 0;
     enemyX = random(width);
